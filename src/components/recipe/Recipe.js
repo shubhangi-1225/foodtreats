@@ -79,6 +79,7 @@ const Recipe = () => {
           <div className='main-recipe-trail-content'>
             <p className='main-recipe-trail-para'></p>
           </div>
+          
         </div>
         <button className='main-recipe-trail-button'></button>
 
