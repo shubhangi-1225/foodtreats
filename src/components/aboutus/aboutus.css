@@ -1,0 +1,306 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main-about-background {
+    /* border: solid red; */
+    margin-top: 85px;
+    height: 180px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    width: 100%;
+    background-image: url(../images/banner.jpg);
+}
+
+.main-about-overlay {
+    height: 100%;
+    width: 100%;
+    background-color: rgb(0, 0, 0, 0.8);
+}
+
+.main-about-head1 {
+    font-size: 30px;
+    font-family: cursive;
+    color: #FFFFFF;
+    font-weight: bold;
+    padding-top: 70px;
+    padding-left: 200px;
+}
+
+.main-about-container {
+    /* border: solid red; */
+    height: auto;
+    margin-top: 100px;
+}
+
+
+.main-about-col1 {
+    /* border: solid yellow; */
+    height: auto;
+    margin-top: 50px !important;
+}
+
+.main-about-col1-div {
+    /* border: solid hotpink; */
+    border: gainsboro 1px solid;
+    height: 500px;
+    border-radius: 5px;
+
+}
+
+.underline-flex-div-new2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.underline-new2 {
+    border: solid 2px #005F6B;
+    width: 200px;
+
+}
+
+.main-about-col1-div-h1 {
+    font-size: 30px;
+    text-align: center;
+    font-family: cursive;
+    color: #005F6B;
+    margin-top: 50px;
+}
+
+.main-about-col1-div-p1 {
+    font-size: 22px;
+    margin-top: 50px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: center;
+    color: #4D4D4D;
+}
+
+.main-about-col1-div-p2 {
+    font-size: 22px;
+    margin-top: 2px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: center;
+    color: #4D4D4D;
+}
+
+.main-about-col1-div-p3 {
+    font-size: 22px;
+    margin-top: 2px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: center;
+    color: #4D4D4D;
+
+}
+
+span {
+    font-size: 22px;
+    color: #FDB833;
+    font-family: cursive;
+}
+
+.main-about-col2 {
+    /* border: solid green; */
+    height: auto;
+    margin-top: 100px !important;
+
+}
+
+.main-about-col2-div {
+    /* border: solid black; */
+    border: solid 1px gainsboro;
+    height: 240px;
+    border-radius: 5px;
+
+}
+
+.main-about-col2-div-h1 {
+    font-size: 30px;
+    text-align: center;
+    color: #FDB833;
+    margin-top: 60px;
+    font-family: cursive;
+    font-weight: bold;
+
+
+}
+
+.main-about-col2-div-p {
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+    color: #4D4D4D;
+
+}
+
+.main-about-col3 {
+    /* border: solid 1px blue; */
+    height: auto;
+    margin-top: 100px !important;
+}
+
+.demo-card {
+    width: 270px;
+    border: solid 5px gainsboro;
+    height: 350px;
+    border-radius: 5px;
+    overflow: hidden;
+    position: relative;
+}
+
+.demo-card-img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 2px;
+
+}
+
+.demo-card-body {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    background-color: #1f3d4738;
+    backdrop-filter: blur(5px);
+    border-radius: 5px;
+    color: #fff;
+    padding: 30px;
+    right: -100%;
+    top: 0;
+
+
+    /* for right side slide ------> */
+    /* right: -100%; 
+    top: 0; */
+
+    /* for left side slide -----> */
+    /* left: -100%;
+    top: 0; */
+
+    /* for bottom side se upar slide ----> */
+    /* bottom: -100%; */
+
+
+    /* for top side se upar slide ----> */
+    /* top: -100%; */
+
+
+    /* 1st way manually writing opacity after ,   -----> */
+    /* background-color: rgb(139, 0, 0,0.5); */
+
+    /* 2nd way that is color picker hex code ----> */
+    /* background-color: #eb34c042; */
+
+    /* 3rd way write color then select rgb but tranparent one ------>  */
+    /* background-color:  rgba(255, 0, 0, 0.336); */
+
+
+
+}
+
+.demo-card:hover .demo-card-body {
+    right: 0;
+    transition: 2s;
+
+    /* for slide from right side  ------> */
+    /* right: 0; 
+     transition: 2s; */
+
+
+    /* for slide from left side -------> */
+    /* left:0;
+    transition: 2s; */
+
+    /* for slide from bottom side -----> */
+    /* bottom:0;
+     transition: 2s; */
+
+
+
+    /* for slide from top side  ------> */
+    /* top:0;
+     transition: 2s;  */
+
+}
+
+.demo-card-title {
+    font-size: 30px;
+    text-transform: capitalize;
+    font-weight: 500;
+    text-align: center;
+    margin-top: 80px;
+
+}
+
+.demo-card-icon-flex {
+    color: #FFFFFF;
+    font-size: 17px;
+    font-weight: bold;
+    text-align: center;
+
+}
+
+.main-about-col4 {
+    /* border: solid darkcyan; */
+    height: auto;
+    margin-top: 30px !important;
+
+}
+
+.underline-flex-div-new222 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.underline-new222 {
+    border: solid 2px #005F6B;
+    width: 120px;
+}
+
+.main-about-col4-head {
+    margin-bottom: 0px;
+    font-size: 30px;
+    font-family: cursive;
+    color: #005F6B;
+    padding-top: 100px;
+    text-decoration-thickness: 3px;
+}
+
+.main-about-col4-div {
+    border: solid 1px gainsboro;
+    border-radius: 5px;
+    height: 300px;
+    margin-top: 20px;
+}
+
+.main-about-col4-para1 {
+    font-size: 20px;
+    text-align: center;
+    color: #4D4D4D;
+    margin-top: 80px;
+}
+
+.main-about-col4-para2 {
+    font-size: 17px;
+    text-align: center;
+    color: #4D4D4D;
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-decoration-color: #4D4D4D;
+    font-family: cursive;
+    margin-bottom: 0px;
+
+}
+
+.main-about-col4-icon {
+    margin-top: 10px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    color: orange;
+
+}

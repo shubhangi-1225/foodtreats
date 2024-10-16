@@ -1,0 +1,200 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main-contact-background {
+    /* border: solid red; */
+    margin-top: 85px;
+    height: 180px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    width: 100%;
+    background-image: url(../images/banner.jpg);
+}
+
+.main-contact-overlay {
+    height: 100%;
+    width: 100%;
+    background-color: rgb(0, 0, 0, 0.8);
+}
+
+.main-contact-head1 {
+    font-size: 30px;
+    font-family: cursive;
+    color: #FFFFFF;
+    font-weight: bold;
+    padding-top: 70px;
+    padding-left: 200px;
+}
+
+.main-contact-container {
+    /* border: solid yellow; */
+    margin-top: 100px;
+    height: auto;
+
+}
+
+.main-contact-col1 {
+    /* border: solid green; */
+    height: 650px;
+
+}
+
+.main-contact-div1 {
+    border: solid 1px gainsboro;
+    height: 630px;
+    width: 500px;
+    border-radius: 5px;
+    /* background-color: red */
+
+}
+
+.underline-flex-div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.underline-new {
+    border: solid 2px #005F6B;
+    width: 190px;
+    margin-left: 20px;
+}
+
+.main-contact-box-h1 {
+    font-size: 20px;
+    font-family: cursive;
+    color: #005F6B;
+    margin-top: 50px;
+    margin-left: 20px;
+}
+
+.main-contact-input1 {
+    width: 450px;
+    height: 45px;
+    margin-top: 30px;
+    padding-left: 10px;
+    border: solid 1px gainsboro;
+    outline: none;
+    background-color: transparent;
+    margin-left: 20px;
+
+}
+
+.main-contact-input1::placeholder {
+    color: #4D4D4D;
+    font-size: 15px;
+}
+
+.main-contact-text {
+    width: 450px;
+    height: 200px;
+    margin-top: 20px;
+    padding-left: 10px;
+    border: solid 1px gainsboro;
+    outline: none;
+    background-color: transparent;
+    margin-left: 20px;
+}
+
+.main-contact-text::placeholder {
+    color: #4D4D4D;
+    font-size: 15px;
+}
+
+.main-contact-button {
+    border: none;
+    background-color: #FDB833;
+    font-size: 15px;
+    color: white;
+    padding: 10px;
+    width: 450px;
+    margin-top: 20px;
+    border-radius: 5px;
+    margin-left: 23px;
+}
+
+.main-contact-button:hover {
+    background-color: #005F6B;
+    transition: 1s;
+}
+
+.main-contact-col2 {
+    /* border: solid blue; */
+    height: 600px;
+}
+
+.main-contact-contentdiv {
+    border: solid 1px gainsboro;
+    border-radius: 5px;
+    /* background-color: red; */
+    height: auto;
+    padding-left: 20px;
+}
+
+.underline-flex-div-new {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.underline-new1 {
+    border: solid 2px #005F6B;
+    width: 180px;
+}
+
+.main-contact-contentdiv-h1 {
+    font-size: 20px;
+    color: #005F6B;
+    font-family: cursive;
+    margin-top: 50px;
+}
+
+.main-contact-contentdiv-para {
+    font-size: 17px;
+    font-weight: bold;
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    margin-top: 30px;
+    margin-bottom: 0px;
+    color: #4D4D4D;
+}
+
+.main-contact-contentdiv-p {
+    font-size: 15px;
+    color: #4D4D4D;
+    margin-top: 0px;
+}
+
+.main-contact-map {
+    /* border: solid red; */
+    height: auto;
+    margin-top: 100px;
+}
+
+.underline-flex-div-new-map {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.underline-new-map {
+    border: solid 2px #005F6B;
+    width: 200px;
+}
+
+.main-contact-map-h1 {
+    font-size: 20px;
+    color: #005F6B;
+    font-family: cursive;
+}
+
+.main-contact-iframe {
+    width: 100%;
+    height: 500px;
+    border: 0px;
+    margin-top: 50px;
+}

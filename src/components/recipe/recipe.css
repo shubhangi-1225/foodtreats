@@ -1,0 +1,148 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main-recipe-div {
+    /* border: solid red; */
+    height: 180px;
+    margin-top: 85px;
+    background-image: url("../images/banner.jpg");
+    background-position: center;
+    background-size: cover;
+    position: relative;
+}
+
+.main-recipe-div-overlay {
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    position: absolute;
+}
+
+.main-recipe-div-head {
+    font-size: 30px;
+    font-family: cursive;
+    color: #FFFFFF;
+    font-weight: bold;
+    padding-top: 70px;
+    padding-left: 200px;
+    text-transform: capitalize;
+}
+
+.cat-flex-div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.cat-head {
+    text-transform: capitalize;
+    font-size: 30px;
+    font-family: cursive;
+    color: #005F6B;
+    margin-bottom: 0px;
+    margin-top: 100px;
+}
+
+.cat-underline-div {
+    border: #005F6B 2px solid;
+    width: 300px;
+}
+
+.main-recipe-container {
+    border: red solid ;
+    height: auto;
+    margin-top: 80px;
+}
+
+.main-recipe-col1 {
+    /* border: solid green; */
+    height: auto;
+}
+
+.main-recipe-col1-div {
+    /* border: black solid; */
+    height: auto;
+    width: 265px;
+
+}
+
+.main-recipe-img-div {
+    /* border: purple solid ; */
+    height: 180px;
+    width: 260px;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    overflow: hidden;
+}
+
+.main-recipe-img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+}
+
+.main-recipe-img:hover {
+    transform: scale(1.1);
+    transition: 1s;
+
+}
+
+.main-recipe-cont-div {
+    /* border: yellow solid ; */
+    height: 50px;
+    width: 260px;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+    background-color: #FFFFFF;
+    box-shadow: 0px 2px 5px #4A4A4A;
+
+    /* this below is wrong -----> for box shadow */
+    /* box-shadow: rgb(74, 74, 74,0.8) ; */
+    /* this above is for opacity */
+}
+
+.main-recipe-cont {
+    font-size: 20px;
+    text-align: center;
+    padding-top: 8px;
+    font-weight: 900;
+    color: black;
+    text-transform: uppercase;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+
+.main-recipe-cont:hover {
+    color: #FDB833;
+    transition: 1s;
+}
+
+/* for trial --------> */
+
+.main-recipe-trail{
+    border: solid yellow ;
+    height: 500px;
+}
+
+.main-recipe-trail{
+
+}
+.main-recipe-trail-main-div{
+
+}
+
+.main-recipe-trail-content{
+
+}
+
+.main-recipe-trail-para{
+
+}
+.main-recipe-trail-button{
+    
+}

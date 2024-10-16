@@ -1,0 +1,155 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main-footer {
+    background-color: #FFFDE7;
+    /* background-color: #FDB833; */
+    padding: 20px;
+    margin-top: 200px;
+    height: auto;
+
+}
+
+.main-footer-row {
+    /* border: solid red; */
+    height: auto;
+}
+
+.main-footer-head {
+    padding-top: 30px;
+    font-size: 25px;
+    font-family: cursive;
+    color: #FDB833;
+    /* color: #4D4D4D; */
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+
+.main-footer-home {
+    font-size: 15px;
+    color: #4D4D4D;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.main-footer-home:hover {
+    color: #005F6B;
+    transition: 1s;
+}
+
+.main-footer-paraone {
+    font-size: 17px;
+    margin-top: 30px;
+    color: #4D4D4D;
+    font-family: cursive;
+
+}
+
+.main-footer-div {
+    padding-top: 30px;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 0px;
+    margin-left: 380px;
+    color: #FDB833;
+    /* color: #4D4D4D; */
+    /* border: solid red; */
+}
+
+.main-footer-div2 {
+    display: flex;
+    padding-top: 0px;
+    /* border: solid yellow; */
+}
+
+.main-footer-icon1 {
+    font-size: 25px;
+    padding-top: 0px;
+    font-weight: bold;
+    margin-left: 400px;
+    color: #4D4D4D;
+}
+
+.main-footer-icon1:hover {
+    color: #005F6B;
+    transition: 1s;
+}
+
+.main-footer-icon2 {
+    font-size: 25px;
+    padding-top: 0px;
+    font-weight: bold;
+    margin-left: 10px;
+    color: #4D4D4D;
+}
+
+.main-footer-icon2:hover {
+    color: #005F6B;
+    transition: 1s;
+}
+
+.main-footer-more-flex {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+
+}
+
+.main-footer-more {
+    margin-bottom: 15px;
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #FDB833;
+    /* color: #4D4D4D; */
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    width: 220px;
+    /* border: solid green; */
+
+}
+
+.main-footer-photo {
+    display: flex;
+    /* border: solid pink; */
+
+}
+
+.main-footer-photo1 {
+    display: flex;
+    margin-top: 5px;
+
+}
+
+.main-footer-imagediv {
+    /* border: solid blueviolet; */
+    height: 60px;
+    width: 60px;
+    margin-left: 270px;
+
+}
+
+.main-footer-imagediv1 {
+    /* border: solid blueviolet; */
+    height: 60px;
+    width: 60px;
+    margin-left: 10px;
+}
+
+.cheff {
+    height: 100%;
+    width: 100%;
+
+}
+
+.main-footer-paratwo {
+    text-align: center;
+    color: #4D4D4D;
+    font-weight: bold;
+    font-size: 15px;
+}

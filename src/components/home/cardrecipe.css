@@ -1,0 +1,118 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main-card-container {
+    /* border: solid red; */
+    height: auto !important;
+    margin-top: 100px !important;
+}
+
+.carddiv {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.main-card-h1 {
+    font-size: 35px;
+    font-family: cursive;
+    margin-bottom: 0px;
+    color: #005F6B;
+
+}
+
+/* 2nd method for underline  that is take empty div ------> */
+.main-underline {
+    border: solid 2px #005F6B;
+    width: 270px;
+    margin-top: 0px;
+       
+    /* first method for underline below ----> */
+    /* color: #FF4D80; */
+    /* text-decoration: underline; */
+    /* text-decoration-thickness: 5px; */
+    /* text-decoration-color: #005F6B */
+}
+
+.main-card-col {
+    /* border: solid yellow; */
+    height: auto;
+    margin-top: 30px !important;
+}
+
+.main-card-col-maindiv {
+    /* border: solid green; */
+    height: auto;
+    width: 300px;
+    margin-left: 5px;
+    border-radius: 15px;
+    background-color: #FFF9EC;
+    box-shadow: 0px 2px 5px #4A4A4A;
+    /* box-shadow: -5px -5px 5px #4A4A4A; */
+    /* background-color: #ffffff;
+    box-shadow: 10px 10px 20px #4A4A4A; */
+}
+
+.main-card-col-imagediv {
+    /* border: solid green; */
+    height: 220px;
+    width: 250px;
+    margin-top: 30px;
+    border-radius: 5px;
+    margin-left: 8%;
+    overflow: hidden;
+}
+
+.main-card-col-image {
+    height: 100%;
+    width: 100%;
+    margin-top: 20px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    object-fit: cover;
+}
+.main-card-col-image:hover{
+    transform: scale(1.1);
+    transition: 1s;
+    
+}
+
+.main-card-col-contentdiv {
+    /* border: solid darkmagenta; */
+    height: 230px;
+    width: 290px;
+}
+
+.main-card-col-h1 {
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+    font-family: cursive;
+    margin-top: 20px;
+    color: #4D4D4D;
+}
+.main-card-col-h1:hover{
+    text-decoration: underline;
+    text-decoration-color: #4D4D4D;
+}
+
+.icon-div-flex {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.star-icon1 {
+    font-size: 17px;
+    color: #FDB833;
+}
+
+.card-para {
+    font-size: 15px;
+    margin-top: 10px;
+    margin-left: 20px;
+    color: #4D4D4D
+}
