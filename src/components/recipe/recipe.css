@@ -50,7 +50,9 @@
     border: #005F6B 2px solid;
     width: 300px;
 }
-
+.veeru{
+    border:1px , solid , black;
+}
 .main-recipe-container {
     border: red solid ;
     height: auto;
