@@ -28,7 +28,7 @@ const Recipe = () => {
 
       <Container className='main-recipe-container'>
         <Row>
-          {/* <Col lg={3} className='main-recipe-col1'>
+           <Col lg={3} className='main-recipe-col1'>
             <div className='main-recipe-col1-div'>
               <div className='main-recipe-img-div'>
                 <img alt='' src={image1} className='main-recipe-img' />
@@ -37,9 +37,9 @@ const Recipe = () => {
                 <h1 className='main-recipe-cont'>chicken</h1>
               </div>
             </div>
-          </Col> */}
+          </Col> 
 
-          {/* <Col lg={3} className='main-recipe-col1'>
+           <Col lg={3} className='main-recipe-col1'>
             <div className='main-recipe-col1-div'>
               <div className='main-recipe-img-div'>
                 <img alt='' src={image2} className='main-recipe-img' />
@@ -48,8 +48,8 @@ const Recipe = () => {
                 <h1 className='main-recipe-cont'>pasta</h1>
               </div>
             </div>
-          </Col> */}
-{/* 
+          </Col> 
+
           <Col lg={3} className='main-recipe-col1'>
             <div className='main-recipe-col1-div'>
               <div className='main-recipe-img-div'>
@@ -59,9 +59,9 @@ const Recipe = () => {
                 <h1 className='main-recipe-cont'>vegetarian</h1>
               </div>
             </div>
-          </Col> */}
+          </Col> 
 
-          {/* <Col lg={3} className='main-recipe-col1'>
+   <Col lg={3} className='main-recipe-col1'>
             <div className='main-recipe-col1-div'>
               <div className='main-recipe-img-div'>
                 <img alt='' src={image4} className='main-recipe-img' />
@@ -70,29 +70,7 @@ const Recipe = () => {
                 <h1 className='main-recipe-cont'>dessert</h1>
               </div>
             </div>
-          </Col> */}
-
-        {/* for trail----------> */}
-
-        <Col lg={3} className='main-recipe-trail' >
-        <div className='main-recipe-trail-main-div'>
-          <div className='main-recipe-trail-content'>
-            <p className='main-recipe-trail-para'></p>
-          </div>
-          
-        </div>
-        <button className='main-recipe-trail-button'></button>
-
-        
-        
-        
-        
-        </Col>
-        <Col lg={3} className='main-recipe-trail' ></Col>
-        <Col lg={3} className='main-recipe-trail' ></Col>
-        <Col lg={3} className='main-recipe-trail' ></Col>
-
-
+          </Col> 
 
 
 
