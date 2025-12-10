@@ -50,6 +50,7 @@
     margin-left: 5px;
     border-radius: 15px;
     background-color: #FFF9EC;
+    /* background-color: aquamarine; */
     box-shadow: 0px 2px 5px #4A4A4A;
     /* box-shadow: -5px -5px 5px #4A4A4A; */
     /* background-color: #ffffff;
@@ -115,4 +116,64 @@
     margin-top: 10px;
     margin-left: 20px;
     color: #4D4D4D
+}
+
+/* <================  media query ==================> */
+/* Styles for modern mobile phones */
+@media (max-width:768px) {
+    .main-card-container {
+        width: 900px !important;
+        height: auto !important;
+        margin-top: 10px !important;
+    }
+    .main-card-col-maindiv {
+        width: 850px;
+        height: auto;
+        /* background-color: red ; */
+        margin-left: 10px;
+    }
+    .main-card-col-imagediv {
+        width: 790px;
+        height: 600px;
+        margin-top: 0px;
+        margin-left: 28px;
+    }
+    .main-card-col-contentdiv {
+        width: 785px !important;
+        margin-left: 32px;
+        height: 500px;
+    }
+    .main-card-col-h1 {
+        font-size: 50px;
+        margin-top: 30px;
+    }
+    .star-icon1 {
+        font-size: 50px;
+        margin-top: 10px;
+    }
+    .card-para {
+        font-size: 40px;
+        margin-top: 30px;
+        text-align: center;
+    }
+    .main-card-col {
+        height: auto;
+        margin-top: 50px !important;
+    }
+    .main-card-col-image {
+        margin-top: 50px;
+    }
+    .main-card-h1 {
+        font-size: 50px;
+        margin-top: 40px;
+    }
+    .carddiv {
+        display: flex;
+        flex-direction: column;
+    }
+    .main-underline {
+        width: 400px;
+
+    }
+
 }

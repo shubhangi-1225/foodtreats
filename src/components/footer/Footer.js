@@ -21,7 +21,7 @@ const Footer = () => {
       <footer className='main-footer'>
         <Container>
           <Row className='main-footer-row'>
-            <Col lg={6} className='main-footer-col1'>
+            <Col lg={6} xs={12} className='main-footer-col1'>
               <div>
                 <h1 className='main-footer-head'>Delicious Delights</h1>
               </div>
@@ -42,7 +42,7 @@ const Footer = () => {
 
             {/* second col ---> */}
 
-            <Col lg={6} className='main-footer-col2'>
+            <Col lg={6} xs={12} className='main-footer-col2'>
               <div>
                 <h1 className='main-footer-div'>Connect With Us</h1>
               </div>
@@ -69,7 +69,6 @@ const Footer = () => {
               </div>
             </Col>
           </Row>
-
           <hr></hr>
           <div>
             <p className='main-footer-paratwo'> Copyright @2024 Delicious Delights All rights reserved.</p>

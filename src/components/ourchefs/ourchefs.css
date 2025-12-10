@@ -79,11 +79,12 @@
 }
 
 .main-chef-col1-contentdiv {
-    /* border: solid red; */
+    /* border: solid purple; */
     height: 490px;
     width: 650px;
     border: solid 1px gainsboro;
     border-radius: 5px;
+    /* background-color: red; */
 
 }
 
@@ -203,6 +204,7 @@
     text-align: center;
     margin-top: 10px;
     font-family: cursive;
+    /* border: solid green; */
 
 }
 
@@ -226,4 +228,114 @@
     /* border: solid darkmagenta; */
     height: auto;
     margin-top: 30px !important;
+}
+
+
+
+
+/* <================  media query ==================> */
+/* Styles for modern mobile phones */
+@media (max-width:768px) {
+    .main-chef-div {
+        width: 900px;
+        height: 220px;
+    }
+    .main-chef-div-head {
+        font-size: 50px;
+        padding-left: 50px;
+    }
+    .main-chef-container {
+        height: auto;
+        width: 900px !important;
+    }
+    .main-chef-title {
+        font-size: 45px;
+    }
+    
+  .underline-new22-chef {
+         width: 240px;
+         margin-bottom: 50px;
+    }
+    .underline-flex-div-new22-chef {
+        /* flex-direction: row; */
+    }
+    .main-chef-col1 {
+        height: auto;
+    }
+    .main-chef-col1-imgdiv {
+    height: 750px;
+    width: 750px;
+    margin-left: 60px;
+    }
+    .main-chef-col1-contentdiv {
+        width: 865px;
+        height: 790px;
+        border: solid 5px gainsboro;
+    }
+    .main-chef-contentdiv-h1 {
+        font-size: 50px;
+    
+    }
+    .main-chef-contentdiv-p {
+        font-size: 30px;
+    }
+    .main-flex-content-p1 {
+        font-size: 32px;
+        text-decoration-thickness: 5px;
+    }
+    .main-flex-content-p2 {
+        font-size: 35px;
+    }
+    .main-chef-content-paragraph {
+        font-size:30px ;
+        line-height: 40px;
+    }
+    .icon-check {
+        font-size: 30px;
+    }
+    .underline-flex-div-team {
+        /* flex-direction: row; */
+    }
+    .main-chef-title2 {
+        font-size: 45px;
+    }
+    .underline-new22-team {
+        width: 250px;
+        margin-bottom: 50px;
+    }
+    .main-chef-col2 {
+        height: 900px;
+        /* margin-bottom: 50px; */
+    }
+    .main-chef-col2-div {
+        width: 760px;
+        height: 850px;
+        margin-left: 50px;
+    }
+    .main-chef-col3 {
+        height: 900px;
+    }
+    .main-chef-col2-div-image {
+        height: 700px;
+        width: 760px;
+        margin-top: 0px;
+        /* margin-bottom: 50px; */
+    }
+    .chef-name {
+        /* height:; */
+        font-size: 40px;
+        margin-top: 30px;
+        margin-bottom: 20px;
+    }
+    .chef-position {
+        font-size: 25px;
+    }
+    .main-chef-col3-div {
+        width: 760px;
+        height: 850px;
+        margin-left: 50px;
+        margin-top: 30px;
+    }
+
+    
 }

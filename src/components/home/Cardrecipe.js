@@ -24,7 +24,7 @@ const Cardrecipe = () => {
 
 
                 <Row>
-                    <Col lg={3} className='main-card-col'>
+                    <Col lg={3} xs={12} className='main-card-col'>
                         <div className='main-card-col-maindiv'>
                             <div className='main-card-col-imagediv'>
                                 <img alt='' src={divimage1} className='main-card-col-image' />
@@ -44,7 +44,7 @@ const Cardrecipe = () => {
                     </Col>
 
 
-                    <Col lg={3} className='main-card-col'>
+                    <Col lg={3} xs={12} className='main-card-col'>
                         <div className='main-card-col-maindiv'>
                             <div className='main-card-col-imagediv'>
                                 <img alt='' src={divimage3} className='main-card-col-image' />
@@ -58,13 +58,13 @@ const Cardrecipe = () => {
                                     <IoIosStarOutline className='star-icon1' />
                                     <IoIosStarOutline className='star-icon1' />
                                 </div>
-                                <p className='card-para'>A burger is a patty of ground beef grilled and placed between two halves of a bun. Slices of raw onion, tomato, pickled cucumber, cheese, lettuce, bacon, mayonnaise, and other ingredients add flavor. </p>
+                                <p className='card-para'>A burger is a patty of ground beef grilled and placed between two halves of a bun. Slices of raw onion, tomato, pickled cucumber, cheese, lettuce, bacon, mayonnaise. </p>
                             </div>
                         </div>
                     </Col>
 
 
-                    <Col lg={3} className='main-card-col'>
+                    <Col lg={3} xs={12} className='main-card-col'>
 
                         <div className='main-card-col-maindiv'>
                             <div className='main-card-col-imagediv'>
@@ -85,7 +85,7 @@ const Cardrecipe = () => {
                         </Col>
 
 
-                    <Col lg={3} className='main-card-col'>
+                    <Col lg={3} xs={12} className='main-card-col'>
                         <div className='main-card-col-maindiv'>
                             <div className='main-card-col-imagediv'>
                                 <img alt='' src={divimage4} className='main-card-col-image' />

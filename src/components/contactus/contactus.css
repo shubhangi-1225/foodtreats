@@ -45,10 +45,11 @@
 
 .main-contact-div1 {
     border: solid 1px gainsboro;
+    /* border: solid orange; */
     height: 630px;
     width: 500px;
     border-radius: 5px;
-    /* background-color: red */
+    
 
 }
 
@@ -129,8 +130,8 @@
 
 .main-contact-contentdiv {
     border: solid 1px gainsboro;
+    /* border: solid olive; */
     border-radius: 5px;
-    /* background-color: red; */
     height: auto;
     padding-left: 20px;
 }
@@ -197,4 +198,123 @@
     height: 500px;
     border: 0px;
     margin-top: 50px;
+}
+
+
+/* <================  media query ==================> */
+/* Styles for modern mobile phones */
+@media (max-width:768px) {
+    .main-contact-background {
+        width: 900px;
+        height: 220px;
+    }
+
+    .main-contact-head1 {
+        font-size: 50px;
+        padding-left: 50px;
+    }
+
+    .main-contact-container {
+        width: 900px !important;
+        height: auto !important;
+    }
+    .main-contact-col1 {
+        height: auto;
+        margin-bottom: 200px;
+    }
+    .main-contact-div1 {
+        height: 1200px;
+        width: 865px;
+        border: solid 1px gray;
+    }
+
+   
+    
+    .underline-new {
+        width: 450px;
+        margin-bottom: 50px;
+ 
+    }
+    
+    .main-contact-box-h1 {
+        font-size: 45px;
+ 
+    }
+    .main-contact-input1 {
+        border: solid 1px gray;
+        width: 820px;
+        height: 110px;
+    }
+    .main-contact-input1::placeholder {
+        font-size: 35px;
+    }
+    .main-contact-text {
+        border: solid 1px gray;
+        width: 820px;
+        height: 400px;
+
+    }
+    .main-contact-text::placeholder {
+        font-size: 35px;
+    }
+    .main-contact-button {
+        width: 825px ;
+        font-size: 35px;
+        margin-left: 18px;
+        height: 100px;
+    }
+
+    .main-contact-col2 {
+        height: auto;
+        margin-bottom: 200px;
+    }
+    .main-contact-contentdiv {
+        height: 800px;
+        border: solid 1px gray;
+    }
+    .underline-flex-div-new {
+     
+        /* flex-direction: row; */
+      
+    }
+    
+    .underline-new1 {
+   
+        width: 420px;
+        margin-bottom: 50px;
+    }
+    
+    .main-contact-contentdiv-h1 {
+        font-size: 45px;
+    
+    }
+    .main-contact-contentdiv-para {
+        font-size: 37px;
+    }
+    .main-contact-contentdiv-p {
+        font-size: 35px;
+    }
+    .main-contact-map {
+        margin-top: 0px;
+        height: auto;
+    }
+
+    .main-contact-iframe {
+        height: 700px;
+    }
+
+
+    .underline-new-map {
+  
+        width: 480px;
+        margin-bottom: 50px;
+    }
+    
+    .main-contact-map-h1 {
+        font-size: 45px;
+    
+    }
+    
+
+
 }

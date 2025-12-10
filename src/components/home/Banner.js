@@ -23,7 +23,7 @@ const Banner = () => {
                     <h1 className='main-banner-h1'>WELCOME TO <span className='main-banner-span1'>FOOD TREATS</span></h1>
                     <p className='main-banner-p'>" No matter how you cook, <span className='main-banner-span2'>Food Treats</span> has many the recipes."</p>
                     <div className='main-banner-btn-flex'>
-                        <button onClick={buttonOne} className='main-banner-btn1'>Recipes</button>
+                        <button onClick={buttonOne} className='main-banner-btn1'>Categories</button>
                         <button onClick={buttonTwo} className='main-banner-btn2'>Ourchefs</button>
                     </div>
 

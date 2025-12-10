@@ -32,7 +32,7 @@ const Result = () => {
 
             <Container className='main-result-container'>
                 <Row>
-                    <Col lg={4} className='main-result-col1'>
+                    <Col lg={4} xs={12} className='main-result-col1'>
                         <div className='main-result-col1-div'>
                             <div className='main-result-img-div'>
                                 <img alt='' src={image1} className='main-result-img' />
@@ -45,7 +45,7 @@ const Result = () => {
                     </Col>
 
 
-                    <Col lg={4} className='main-result-col1'>
+                    <Col lg={4} xs={12} className='main-result-col1'>
                         <div className='main-result-col1-div'>
                             <div className='main-result-img-div'>
                                 <img alt='' src={image2} className='main-result-img' />
@@ -59,7 +59,7 @@ const Result = () => {
 
 
 
-                    <Col lg={4} className='main-result-col1'>
+                    <Col lg={4} xs={12} className='main-result-col1'>
                         <div className='main-result-col1-div'>
                             <div className='main-result-img-div'>
                                 <img alt='' src={image3} className='main-result-img' />
@@ -71,7 +71,7 @@ const Result = () => {
                         </div>
                     </Col>
 
-                    <Col lg={4} className='main-result-col1'>
+                    <Col lg={4} xs={12} className='main-result-col1'>
                         <div className='main-result-col1-div'>
                             <div className='main-result-img-div'>
                                 <img alt='' src={image4} className='main-result-img' />

@@ -31,7 +31,7 @@
 }
 
 .main-about-container {
-    /* border: solid red; */
+    /* border: solid blue; */
     height: auto;
     margin-top: 100px;
 }
@@ -103,7 +103,7 @@ span {
 }
 
 .main-about-col2 {
-    /* border: solid green; */
+    /* border: solid darkgreen; */
     height: auto;
     margin-top: 100px !important;
 
@@ -137,7 +137,7 @@ span {
 }
 
 .main-about-col3 {
-    /* border: solid 1px blue; */
+    /* border: solid 1px purple; */
     height: auto;
     margin-top: 100px !important;
 }
@@ -244,7 +244,7 @@ span {
 }
 
 .main-about-col4 {
-    /* border: solid darkcyan; */
+    /* border: solid darkgoldenrod; */
     height: auto;
     margin-top: 30px !important;
 
@@ -303,4 +303,134 @@ span {
     font-weight: bold;
     color: orange;
 
+}
+
+
+
+
+/* <================  media query ==================> */
+/* Styles for modern mobile phones */
+@media (max-width:768px) {
+    .main-about-background {
+        width: 900px;
+        height: 220px;
+    }
+
+    .main-about-head1 {
+        font-size: 50px;
+        padding-left: 50px;
+
+    }
+
+    .main-about-container {
+        width: 900px !important;
+        height: auto !important;
+    }
+
+    .main-about-col1 {
+        height: auto;
+    }
+
+    .main-about-col1-div {
+        height: 1140px;
+        border: solid 1px gray;
+    }
+
+    .underline-new2 {
+        width: 270px;
+        margin-bottom: 40px;
+    }
+
+    .main-about-col1-div-h1 {
+        font-size: 45px;
+
+    }
+
+    .main-about-col1-div-p1 {
+        font-size: 38px;
+    }
+
+    .main-about-col1-div-p2 {
+        font-size: 38px;
+    }
+
+    .main-about-col1-div-p3 {
+        font-size: 38px;
+    }
+
+    span {
+        font-size: 38px;
+    }
+
+    .main-about-col2 {
+        height: auto;
+    }
+
+    .main-about-col2-div {
+        height: 260px;
+        border: solid 1px gray;
+    }
+
+    .main-about-col2-div-h1 {
+        font-size: 38px;
+    }
+
+    .main-about-col2-div-p {
+        font-size: 35px;
+    }
+
+    .main-about-col3 {
+        height: auto;
+    }
+
+    .demo-card {
+        height: 770px;
+        width: 870px;
+        border: solid 15px gainsboro;
+
+    }
+
+    .demo-card-title {
+        font-size: 80px;
+        margin-top: 150px;
+
+    }
+
+    .demo-card-icon-flex {
+        font-size: 70px;
+    }
+
+    /* .underline-flex-div-new222 {
+        flex-direction: row;
+    } */
+    .underline-new222 {
+        width: 180px;
+        margin-bottom: 50px;
+    }
+
+    .main-about-col4-head {
+        font-size: 45px;
+        text-decoration-thickness: 8px;
+    }
+
+    .main-about-col4-para1 {
+        font-size: 40px;
+    }
+
+    .main-about-col4-para2 {
+        font-size: 35px;
+    }
+
+    .main-about-col4-icon {
+        font-size: 35px;
+    }
+
+    .main-about-col4 {
+        height: auto;
+    }
+
+    .main-about-col4-div {
+        height: 380px;
+        border: solid 1px gray;
+    }
 }

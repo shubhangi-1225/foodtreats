@@ -6,7 +6,7 @@
 
 .main-footer {
     background-color: #FFFDE7;
-    /* background-color: #FDB833; */
+    /* background-color: aquamarine; */
     padding: 20px;
     margin-top: 200px;
     height: auto;
@@ -26,6 +26,7 @@
     /* color: #4D4D4D; */
     font-weight: bold;
     margin-bottom: 20px;
+    /* border: solid black ; */
 }
 
 
@@ -34,6 +35,7 @@
     color: #4D4D4D;
     text-decoration: none;
     font-weight: bold;
+    /* border: solid darksalmon; */
 }
 
 .main-footer-home:hover {
@@ -46,6 +48,7 @@
     margin-top: 30px;
     color: #4D4D4D;
     font-family: cursive;
+    /* border: solid #005F6B */
 
 }
 
@@ -57,7 +60,7 @@
     margin-left: 380px;
     color: #FDB833;
     /* color: #4D4D4D; */
-    /* border: solid red; */
+    /* border: solid green */
 }
 
 .main-footer-div2 {
@@ -72,6 +75,7 @@
     font-weight: bold;
     margin-left: 400px;
     color: #4D4D4D;
+
 }
 
 .main-footer-icon1:hover {
@@ -85,6 +89,7 @@
     font-weight: bold;
     margin-left: 10px;
     color: #4D4D4D;
+ 
 }
 
 .main-footer-icon2:hover {
@@ -116,13 +121,14 @@
 
 .main-footer-photo {
     display: flex;
-    /* border: solid pink; */
+    /* border: solid red; */
 
 }
 
 .main-footer-photo1 {
     display: flex;
     margin-top: 5px;
+    /* border: darkorchid solid; */
 
 }
 
@@ -153,3 +159,89 @@
     font-weight: bold;
     font-size: 15px;
 }
+/* .main-footer-col1{
+    border: solid maroon ;
+}
+.main-footer-col2{
+    border: purple solid;
+} */
+
+
+/* <================  media query ==================> */
+/* Styles for modern mobile phones */
+@media (max-width:768px) {
+
+    .main-footer {
+        width: 900px;
+        height: auto;
+        margin-top: 500px !important;
+        
+    }
+    .main-footer-col1{
+        height: auto;
+    }
+    .main-footer-head {
+        font-size: 50px;
+        margin-bottom: 50px;
+    }
+    
+  .main-footer-home {
+      font-size: 30px;
+
+   }
+   .main-footer-paraone {
+    font-size: 29px;
+    margin-top: 40px;
+}
+.main-footer-col2{
+    height: auto;
+    margin-top: 20px;
+}
+.main-footer-div {
+    font-size: 40px;
+    text-align: end;
+}
+
+.main-footer-icon1 {
+    font-size: 50px;
+    color: black; 
+    font-weight: 900 !important;
+}
+.main-footer-icon2 {
+    font-size: 50px;
+    color: black;
+}
+.main-footer-div2 {
+    width: 400px;
+    justify-content: flex-end;
+    margin-left: 420px !important;
+}
+.main-footer-more {
+    font-size: 40px;
+    width: 450px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+
+}
+.main-footer-imagediv {
+    height: 100px;
+    width: 100px;
+    margin-left: 0px;
+}
+.main-footer-imagediv1 {
+    height: 100px;
+    width: 100px;
+
+} 
+.main-footer-photo {
+    width: 825px;
+    justify-content: flex-end;
+}
+.main-footer-photo1 {
+    justify-content: flex-end;
+}
+.main-footer-paratwo {
+    font-size: 25px;
+}
+}
+

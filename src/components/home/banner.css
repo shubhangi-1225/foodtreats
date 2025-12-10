@@ -6,12 +6,12 @@
 
 .main-banner-div {
     background-image: url('../images/bg.jpg');
-    height: 511px;
+    height: 750px;
     background-size: cover;
     background-position: center;
     position: relative;
     width: 100%;
-    margin-top: 88px;
+    /* margin-top: 200px; */
 }
 
 .main-banner-overlay {
@@ -43,11 +43,14 @@
     color: white;
     font-family: cursive;
     font-weight: bold;
+  
 }
 
 .main-banner-span2 {
     font-size: 25px;
     color: #005F6B;
+    /* color: #FDB833; */
+
     font-family: cursive;
     font-weight: bold;
 }
@@ -87,3 +90,45 @@
     background-color: #005F6B;
     transition: 2s;
 }
+
+
+/* <================  media query ==================> */
+/* Styles for modern mobile phones */
+@media (max-width:768px) {
+
+    .main-banner-div{
+        height: 550px;
+        width: 900px;
+    }
+    .main-banner-btn1 {
+        width: 170px;
+        height: 70px;
+        font-size: 30px;
+
+
+    }
+    .main-banner-btn2 {
+        width: 150px;
+        height: 70px;
+        font-size: 30px;
+
+
+    }
+    .main-banner-h1 {
+        font-size: 50px;
+    }
+    .main-banner-span1 {
+        font-size: 50px;
+    }
+    .main-banner-p {
+        font-size: 29px;
+        /* letter-spacing: 0px; */
+    }
+    .main-banner-span2 {
+        font-size: 27px;
+    }
+
+}
+
+
+ 

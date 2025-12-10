@@ -35,6 +35,7 @@
     display: flex;
     flex-direction: column;
     align-items: center;
+    /* border: black solid; */
 }
 
 .cat-head {
@@ -54,30 +55,38 @@
     border:1px , solid , black;
 }
 .main-recipe-container {
-    border: red solid ;
+    /* border: red solid ; */
     height: auto;
     margin-top: 80px;
 }
 
 .main-recipe-col1 {
-    /* border: solid green; */
-    height: auto;
+    /* border: solid darkblue; */
+    /* border: gainsboro solid 1px; */
+    height: 250px;
+    margin-top: 30px !important
 }
 
 .main-recipe-col1-div {
     /* border: black solid; */
+    /* border: gainsboro solid 1px; */
     height: auto;
     width: 265px;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+    /* box-shadow: 0px 2px 5px #4A4A4A; */
 
 }
 
 .main-recipe-img-div {
     /* border: purple solid ; */
+    border: gainsboro solid 1px;
     height: 180px;
     width: 260px;
     border-top-left-radius: 5px;
     border-top-right-radius: 5px;
     overflow: hidden;
+    box-shadow: -0px -1px 1px #4A4A4A;
 }
 
 .main-recipe-img {
@@ -98,10 +107,11 @@
     /* border: yellow solid ; */
     height: 50px;
     width: 260px;
-    border-bottom-left-radius: 5px;
-    border-bottom-right-radius: 5px;
+    /* border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px; */
     background-color: #FFFFFF;
-    box-shadow: 0px 2px 5px #4A4A4A;
+    border: gainsboro solid 1px;
+    box-shadow: 0px 2px 2px #4A4A4A;
 
     /* this below is wrong -----> for box shadow */
     /* box-shadow: rgb(74, 74, 74,0.8) ; */
@@ -122,4 +132,57 @@
 .main-recipe-cont:hover {
     color: #FDB833;
     transition: 1s;
+}
+
+/* <================  media query ==================> */
+/* Styles for modern mobile phones */
+@media (max-width:768px) {
+
+    .main-recipe-div {
+        width: 900px;
+        height: 220px;
+    }
+    .main-recipe-div-head {
+        font-size: 50px;
+        padding-left: 50px;
+    }
+    
+    .cat-head {
+        font-size: 50px;
+  
+    }
+    .cat-underline-div {
+        width: 450px;
+   
+    }
+    .cat-flex-div {
+        width: 500px;
+        margin-left: 195px;
+
+    }
+    .main-recipe-container {
+        width: 900px !important;
+        height: auto;
+    }
+    .main-recipe-col1 {
+        height: 500px;
+
+    }
+    .main-recipe-col1-div {
+        width: 420px;
+        height: 400px;
+
+    }
+    .main-recipe-img-div {
+        width: 420px;
+        height: 400px;
+    }
+    .main-recipe-cont-div {
+        width: 417px;
+        height: 80px;
+        margin-bottom: 50px !important;
+    }
+    .main-recipe-cont {
+        font-size: 40px;
+}
 }

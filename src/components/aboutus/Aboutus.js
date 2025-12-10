@@ -27,7 +27,7 @@ const Aboutus = () => {
         <Row>
           {/* 1 row ====> */}
 
-          <Col lg={12} className='main-about-col1'>
+          <Col lg={12} xs={12} className='main-about-col1'>
             <div className='main-about-col1-div'>
               <div className='underline-flex-div-new2'>
                 <h1 className='main-about-col1-div-h1'>WELCOME !</h1>
@@ -44,7 +44,7 @@ const Aboutus = () => {
           </Col>
 
           {/* 2 row =====> */}
-          <Col lg={4} className='main-about-col2'>
+          <Col lg={4} xs={4} className='main-about-col2'>
             <div className='main-about-col2-div'>
               <h1 className='main-about-col2-div-h1'>10,000+</h1>
               <p className='main-about-col2-div-p' >Happy Customers</p>
@@ -52,7 +52,7 @@ const Aboutus = () => {
           </Col>
 
 
-          <Col lg={4} className='main-about-col2'>
+          <Col lg={4} xs={4}  className='main-about-col2'>
             <div className='main-about-col2-div'>
               <h1 className='main-about-col2-div-h1'>1,000+</h1>
               <p className='main-about-col2-div-p' >Tasty Recipes</p>
@@ -60,7 +60,7 @@ const Aboutus = () => {
           </Col>
 
 
-          <Col lg={4} className='main-about-col2'>
+          <Col lg={4} xs={4} className='main-about-col2'>
             <div className='main-about-col2-div'>
               <h1 className='main-about-col2-div-h1'>5</h1>
               <p className='main-about-col2-div-p' >Star Reviews</p>
@@ -69,7 +69,7 @@ const Aboutus = () => {
 
           {/* 3rd row ===> */}
 
-          <Col lg={3} className='main-about-col3'>
+          <Col lg={3} xs={12} className='main-about-col3'>
             <div className='demo-card'>
               <img alt='' src={aboutusimage1} className='demo-card-img' />
               <div className='demo-card-body'>
@@ -85,7 +85,7 @@ const Aboutus = () => {
             </div>
           </Col>
 
-          <Col lg={3} className='main-about-col3'>
+          <Col lg={3} xs={12} className='main-about-col3'>
             <div className='demo-card'>
               <img alt='' src={aboutusimage2} className='demo-card-img' />
               <div className='demo-card-body'>
@@ -101,7 +101,7 @@ const Aboutus = () => {
             </div>
           </Col>
 
-          <Col lg={3} className='main-about-col3'>
+          <Col lg={3} xs={12} className='main-about-col3'>
             <div className='demo-card'>
               <img alt='' src={aboutusimage3} className='demo-card-img' />
               <div className='demo-card-body'>
@@ -117,7 +117,7 @@ const Aboutus = () => {
             </div>
           </Col>
 
-          <Col lg={3} className='main-about-col3'>
+          <Col lg={3} xs={12} className='main-about-col3'>
             <div className='demo-card'>
               <img alt='' src={aboutusimage4} className='demo-card-img' />
               <div className='demo-card-body'>
@@ -139,7 +139,7 @@ const Aboutus = () => {
             <h1 className='main-about-col4-head'>Reviews</h1>
             <div className='underline-new222'></div>
           </div>
-          <Col lg={4} className='main-about-col4'>
+          <Col lg={4} xs={12}   className='main-about-col4'>
             <div className='main-about-col4-div'>
               <p className='main-about-col4-para1'>" Food Treats has changed my life! I’m now a kitchen rockstar! "</p>
               <p className='main-about-col4-para2'> Gordon Flavortown</p>
@@ -154,7 +154,7 @@ const Aboutus = () => {
           </Col>
 
 
-          <Col lg={4} className='main-about-col4'>
+          <Col lg={4} xs={12} className='main-about-col4'>
             <div className='main-about-col4-div'>
               <p className='main-about-col4-para1'>" I never knew cooking could be this fun! "</p>
               <p className='main-about-col4-para2'> Samantha Spice</p>
@@ -168,7 +168,7 @@ const Aboutus = () => {
             </div>
           </Col>
 
-          <Col lg={4} className='main-about-col4'>
+          <Col lg={4} xs={12} className='main-about-col4'>
             <div className='main-about-col4-div'>
               <p className='main-about-col4-para1'>" These recipes are pure magic! I’m obsessed! "</p>
               <p className='main-about-col4-para2'> Bobby Flavor</p>

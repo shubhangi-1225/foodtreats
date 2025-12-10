@@ -36,6 +36,7 @@
     display: flex;
     flex-direction: column;
     align-items: center;
+    /* border: solid black; */
 }
 
 .intro-result-head {
@@ -63,6 +64,7 @@
     margin-top: 50px;
     padding-bottom: 20px;
     border-radius: 5px;
+    /* border: solid hotpink; */
 }
 
 .main-result-container {
@@ -141,4 +143,64 @@
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     text-transform: capitalize;
 }
+/* <================  media query ==================> */
+/* Styles for modern mobile phones */
+@media (max-width:768px) {
+    .main-result-div {
+        width: 900px;
+        height: 220px;
+    }
+    .main-result-div-head {
+        font-size: 50px;
+        padding-left: 50px;
+    }
+    .intro-result-flex-div {
+        width: 500px;
+        margin-left: 195px;
+    }
+    .intro-result-head {
+        font-size: 50px;
+    }
+    .intro-result-underline-div {
+        width: 150px;
+    }
+    .intro-result {
+        font-size: 32px;
+        width: 880px;
+        height: auto;
+    }
+    .main-result-container {
+        margin-top: 150px !important;
+        width: 900px !important;
+        height: auto;
+    }
+    .main-result-col1 {
+        height: auto;
+        margin-bottom: 50px;
+    }
+    .main-result-col1-div {
+        width: 865px;
+        height: auto;
+        margin-left: 7px;
 
+    }
+    .main-result-img-div {
+        width: 800px;
+        height: 750px;
+        margin-left: 30px;
+    }
+    .main-result-cont-div {
+        width: 800px;
+        height: 120px;
+        margin-left: 30px;
+    }
+    .main-result-cont {
+        font-size: 40px;
+    
+    }
+    .main-result-p {
+        font-size: 30px;
+    }
+
+
+}

@@ -21,12 +21,21 @@ function App() {
         <Navigationbar />
         <Routes>
           <Route path='/' element={<Home />} />
+
+          {/* { BELOW   List all meal categories} */}
           <Route path='/recipe' element={<Recipe />} />
+
+          {/* { BELOW   Filter by Category} */}
+          <Route path='/category/:id' element={<Meals />} /> 
+    
           <Route path='/ourchefs' element={<Ourchefs />} />
           <Route path='/aboutus' element={<Aboutus />} />
           <Route path='/contactus' element={<Contactus />} />
+
+          {/* BELOW  Lookup full meal details by id  */}
           <Route path='/details' element={<Details />} />
-          <Route path='/subrecipe' element={<Meals />} />
+
+          {/* BELOW Search meal by name */}
           <Route path='/result' element={<Result/>}/>
         </Routes>
       </Router>

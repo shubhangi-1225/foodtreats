@@ -6,6 +6,7 @@ import './message.css';
 const Message = () => {
     return (
         <>
+        
             <div className='main-message-div'>
                 <h1 className='main-message-head'>Message from Founder</h1>
                 <div className='main-message-underline'></div>
